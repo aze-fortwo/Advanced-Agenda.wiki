@@ -1,0 +1,12 @@
+Welcome to the Advanced-Agenda intro!
+
+<a href="http://fr.tinypic.com?ref=105txf6" target="_blank"><img src="http://i67.tinypic.com/105txf6.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
+AdvAgenda or Everyday is a learning personnal project  based on the idea that the more we know about ourselves, the more we are free to change ourselves. Everyday will make possible to stock and organize our day data like how much time do we watch TV the last 2 weeks. Those information might seems futiles but if those activities are our daily routine they will have a lot of time consumption in our life.
+
+The ULTIMATE objective of advAgenda is making us more responsible of our 'free' time. Asking ourselves if we really use our time as we want to and more important, what we want to do.
+
+Actually (12/10/2018) Everyday work for it's first purpose: Saving dayly data and set up a graphic day-timelinerelative to activity. Now I work on the data organization for making stats out ouf old saves.
+
+So thanks for your time reading this :)
