@@ -7,6 +7,7 @@ AdvAgenda or Everyday is a learning personnal project  based on the idea that th
 
 The ULTIMATE objective of advAgenda is making us more responsible of our 'free' time. Asking ourselves if we really use our time as we want to and more important, what we want to do.
 
-Actually (12/10/2018) Everyday work for it's first purpose: Saving dayly data and set up a graphic 24 hours timeline relative to activity. Now I work on the data organization for making stats out ouf old saves and make advAgenda the way it should be, usefull.
+Actually (12/10/2018) the program first purpose is saving dayly data and set up a graphic 24 hours timeline relative to activity is operational.
+Now I work on the data organization for making stats out ouf old saves for making advAgenda the way I want it to be, usefull.
 
 Thanks for your time reading this, update is coming :+1: 
