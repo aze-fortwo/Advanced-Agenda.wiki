@@ -10,4 +10,6 @@ The ULTIMATE objective of advAgenda is making us more responsible of our 'free' 
 Actually (12/10/2018) the program first purpose is saving dayly data and set up a graphic 24 hours timeline relative to activity is operational.
 Now I work on the data organization for making stats out ouf old saves for making advAgenda more usefull.
 
+Update (20/10/2018) Stats are shown when console is active (replace Advanced-Agenda.pyw by .py)
+
 Thanks for your time reading this, update is coming :+1: 
