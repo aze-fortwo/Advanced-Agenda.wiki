@@ -12,4 +12,4 @@ Now I work on the data organization for making stats out ouf old saves for makin
 
 Update (20/10/2018) Stats are shown when console is active (replace Advanced-Agenda.pyw by .py)
 
-Thanks for your time reading this, update is coming :+1: 
+Thanks for your time reading this :)
